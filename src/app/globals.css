@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f4f1ea;
+  --paper-2: #ebe6dc;
+  --ink: #122033;
+  --slate: #3a4656;
+  --muted: #5d6a78;
+  --line: #d9d2c5;
+  --card: #fffcf7;
+  --teal: #0e6b67;
+  --teal-deep: #0a4f4c;
+  --teal-soft: #e4f1ef;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-newsreader);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-source-sans), "Source Sans 3", sans-serif;
+}
+
+.font-serif {
+  font-family: var(--font-newsreader), Newsreader, serif;
+}
+
+::selection {
+  background: #cfe4e1;
+}
